@@ -13,4 +13,6 @@ I love this project [NYC Street Trees](http://jillhubley.com/project/nyctrees/)
 
 My self-portrait is inspired by my Instagram profile picture. Not only is this photo very similar to me, I also like its color scheme and give me a state of not caring about everything.
 
+[1](images／IMG_9045.JPG)
+
 During the production process, the biggest problem I encountered was that I couldn't get the graphics or curves that I specifically hoped to get. I got a lot of help on making graphics through [p5js reference](https://p5js.org/zh-Hans/reference/#). Although this is my first time using p5.js web editor, I learned to use it very easily and the experience is very good!
