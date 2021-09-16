@@ -1,5 +1,11 @@
 # [Document the process of creating my sketch](https://editor.p5js.org/chengboxing/sketches/AaFpT6QT1)
 
+【**Eyes**】1 element controlled by the mouse.
+
+【**Earring Star**】1 element that changes over time, independent of the mouse.
+
+【**Earring Moon**】1 element that is different every time you run the sketch.
+
 **I think the creative process this week is very interesting, because I made a still self-portrait live! `sin() is very useful and very magical!` But my final project is not exactly the same as what I planned at the beginning, there are still many areas that need to be improved in the future.**
 
 1. There will always be a small part of the star left in the process of flashing.
