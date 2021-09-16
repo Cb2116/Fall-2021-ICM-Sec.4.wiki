@@ -1,4 +1,4 @@
-
+# Document the process of creating my sketch
 
 **I think the creative process this week is very interesting, because I made a still self-portrait live! `sin() is very useful and very magical!` But my final project is not exactly the same as what I planned at the beginning, there are still many areas that need to be improved in the future.**
 
