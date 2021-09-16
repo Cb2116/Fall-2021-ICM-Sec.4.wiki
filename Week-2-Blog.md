@@ -1,5 +1,7 @@
 # Document the process of creating my sketch
 
+![](https://github.com/Cb2116/Fall-2021-Physical-Computing-Sec.3/blob/main/images/1%205.GIF)
+
 **I think the creative process this week is very interesting, because I made a still self-portrait live! `sin() is very useful and very magical!` But my final project is not exactly the same as what I planned at the beginning, there are still many areas that need to be improved in the future.**
 
 1. There will always be a small part of the star left in the process of flashing.
