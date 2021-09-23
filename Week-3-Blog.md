@@ -9,7 +9,15 @@ For this week’s project, Persia and I co-produced a digital pet.
 When the total value of the three quantities is larger, the pet is happier and his tail will move faster. Come and interact with this cute digital pet!
 
 Here is the sketch of the initial creation project:
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-ICM-Sec.4/blob/main/images/IMG_7704.JPG" width="324" height="324">  
+</p>
 
+Here is the final interface of the project:
+
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-ICM-Sec.4/blob/main/images/IMG_9048.png" width="324" height="324">  
+</p>
 
 
 
