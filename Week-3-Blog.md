@@ -11,6 +11,7 @@
  <img src="https://github.com/Cb2116/Fall-2021-ICM-Sec.4/blob/main/images/IMG_9048.png" width="324" height="324">  
 </p>
 
+
 **For this week’s project, Persia and I co-produced a digital pet. When the total value of the three quantities is larger, the pet is happier and his tail will move faster. Come and interact with this cute digital pet!**
 
 1. You can feed your pet by clicking the green heart on the food bowl in the lower-left corner with your mouse. The fullness of the pet will increase to a maximum of 100. 
