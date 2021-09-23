@@ -1,6 +1,6 @@
 # [Digital Pet](https://editor.p5js.org/chengboxing/sketches/wX0JwxCVm)
 
-**For this week’s project, Persia and I co-produced a digital pet. **
+**For this week’s project, Persia and I co-produced a digital pet.**
 
 1. You can feed your pet by clicking the green heart on the food bowl in the lower-left corner with your mouse. The fullness of the pet will increase to a maximum of 100. 
 2. You can play with the pet by clicking the orange heart on the pet with the mouse. The happiness of the pet will increase to a maximum of 100. 
