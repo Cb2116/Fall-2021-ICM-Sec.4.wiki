@@ -8,3 +8,5 @@ A class to describe a two or three dimensional vector, and a vector is an entity
 
 I think in many p5 projects, p5.Vector can be used to describe a position, velocity, and acceleration a lot. 
 
+![](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/blob/main/images/IMG_8239.JPG)
+
