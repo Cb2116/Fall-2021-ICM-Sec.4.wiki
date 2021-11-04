@@ -14,4 +14,4 @@ The example above is the first pass of the pixels over the original picture. Wha
 
 # The fourth version:
 
-We have iterated on our idea of censorship with pixels, so now the image to start will be fully pixelated and over time we will see a clear image of ourselves. 
+We have iterated on our idea of censorship with pixels, so now the image to start will be fully pixelated and over time we will see the clear image of ourselves like a ripple on the water surface. 
