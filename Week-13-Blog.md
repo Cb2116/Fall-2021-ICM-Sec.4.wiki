@@ -4,7 +4,9 @@ This is a project that triggers sounds and ripples on the screen when a person t
 
 In this project, the audio I used is from Lady Gaga's song Born This Way, and what she said in an [interview](https://www.youtube.com/watch?v=vBk0P27QGmc&list=LL&index=8) in The Hollywood Reporter: Talented, brilliant, incredible, amazing, show stopping, spectacular, never the same, totally unique, completely not ever been done before, unafraid to reference or not reference...
 
-![](https://github.com/Cb2116/Fall-2021-ICM-Sec.4/blob/main/images/%E6%88%AA%E5%B1%8F2021-12-22%20%E4%B8%8A%E5%8D%8811.27.02.png)
+<p align="center">
+ <a href="https://editor.p5js.org/chengboxing/full/IZXJr6M4N"><img src="https://github.com/Cb2116/Fall-2021-ICM-Sec.4/blob/main/images/%E6%88%AA%E5%B1%8F2021-12-22%20%E4%B8%8A%E5%8D%8811.27.02.png"></a>
+</p>
 
 There are two reasons for using it: First, I am a fan of Gaga, and I hope my project can be related to her. The second is that this passage of Gaga contains a number of adjectives full of admiration, which I think is full of positive energy. So I also added the self-portraits made by all the students in the ICM class in the first week of the semester to this project. This means that I want everyone to know that everyone was born this way and you are all worthy of praise!
 
